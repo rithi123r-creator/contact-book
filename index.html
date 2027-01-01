@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Book</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div>
+        <p class="eyebrow">PERSONAL ORGANIZER</p>
+        <h1>Contact Book</h1>
+        <p class="subtitle">Keep all your important contacts in one place.</p>
+      </div>
+      <div class="count"><strong id="contactCount">0</strong><span>Contacts</span></div>
+    </header>
+
+    <section class="panel">
+      <h2 id="formTitle">Add a contact</h2>
+      <form id="contactForm">
+        <input type="hidden" id="editId">
+        <div class="fields">
+          <label>Full name
+            <input id="name" type="text" placeholder="Enter full name" required>
+          </label>
+          <label>Phone number
+            <input id="phone" type="tel" placeholder="Enter phone number" required>
+          </label>
+          <label>Email address
+            <input id="email" type="email" placeholder="name@example.com">
+          </label>
+          <label>Address
+            <textarea id="address" rows="2" placeholder="Enter address"></textarea>
+          </label>
+        </div>
+        <div class="form-actions">
+          <button class="primary" id="saveBtn" type="submit">Add contact</button>
+          <button class="secondary" id="cancelBtn" type="button" hidden>Cancel edit</button>
+        </div>
+      </form>
+      <p id="message" class="message" aria-live="polite"></p>
+    </section>
+
+    <section class="contacts-section">
+      <div class="list-heading">
+        <div>
+          <h2>Your contacts</h2>
+          <p>Search by name or phone number.</p>
+        </div>
+        <input id="search" class="search" type="search" placeholder="Search contacts...">
+      </div>
+      <div id="contactList" class="contact-list"></div>
+      <p id="emptyState" class="empty">No contacts yet. Add your first contact above.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
